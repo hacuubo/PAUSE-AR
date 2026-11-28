@@ -28,10 +28,9 @@
       "nom": "Congrès national d'anesthésie et de réanimation SFAR 2027",
       "niveau": 1,
       "ville": "Paris",
-      "debut": null,
-      "fin": null,
-      "confirme": false,
-      "prochaine_verification": "2026-11-28",
+      "debut": "2027-09-22",
+      "fin": "2027-09-24",
+      "confirme": true,
       "source": "https://www.sfar-lecongres.com/"
     },
     {

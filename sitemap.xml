@@ -338,6 +338,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://pausear.fr/fiche/telehealth-to-support-coordinated-spontaneous-awakening-and-brea/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/high-flow-nasal-cannula-versus-conventional-oxygen-therapy-in-ad/</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -500,6 +506,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://pausear.fr/fiche/prehospital-antibiotics-for-patients-with-suspected-sepsis-the-p/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/prehospital-fluid-resuscitation-for-patients-with-suspected-seps/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/the-sepsis-trial-landscape-a-domain-specific-systematic-review-a/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/effect-of-vasopressin-initiation-threshold-on-septic-shock-morta/</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -644,6 +668,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://pausear.fr/fiche/ringer-s-lactate-versus-saline-in-the-fluids-in-septic-shock-fis/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/cangrelor-versus-crushed-ticagrelor-in-acute-myocardial-infarcti/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -754,6 +784,12 @@
   <url>
     <loc>https://pausear.fr/fiche/association-of-anaesthetists-guidelines-the-use-of-blood-compone/</loc>
     <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/effect-of-positive-end-expiratory-pressure-on-intracranial-press/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
