@@ -1,11 +1,14 @@
 {
- "date": "2026-11-21",
- "sujet": "Les sorties de la semaine du lundi 16 novembre",
+ "date": "2026-11-28",
+ "sujet": "Les sorties de la semaine du lundi 23 novembre",
  "rappel": false,
  "congres": "",
- "lundi": "2026-11-16",
- "nb": 1,
+ "lundi": "2026-11-23",
+ "nb": 4,
  "ancres": [
-  "high-flow-nasal-cannula-versus-conventional-oxygen-therapy-in-ad"
+  "telehealth-to-support-coordinated-spontaneous-awakening-and-brea",
+  "prehospital-antibiotics-for-patients-with-suspected-sepsis-the-p",
+  "prehospital-fluid-resuscitation-for-patients-with-suspected-seps",
+  "ringer-s-lactate-versus-saline-in-the-fluids-in-septic-shock-fis"
  ]
 }

@@ -208,7 +208,13 @@
     "prehospitalextracorporeallifesupportinrefractoryoutofhospitalcardiacarrest",
     "efficacyandsafetyofoliceridineversusremifentanilforanalgesiainmechanicallyventilatedcriticallyilladultscoroamamulticenterassessorblindednoninferiorityrandomizedcontrolledtrial",
     "effectofmegadosevitamincinpatientswithsepsisthecemvisrandomizedclinicaltrial",
-    "highflownasalcannulaversusconventionaloxygentherapyinadultswithdenovoacutehypoxemicrespiratoryfailureasystematicreviewandmetaanalysiswithtrialsequentialanalysis"
+    "highflownasalcannulaversusconventionaloxygentherapyinadultswithdenovoacutehypoxemicrespiratoryfailureasystematicreviewandmetaanalysiswithtrialsequentialanalysis",
+    "thesepsistriallandscapeadomainspecificsystematicreviewandmetaanalysisofadultsepsisrandomizedcontrolledtrials",
+    "effectofpositiveendexpiratorypressureonintracranialpressurecerebralperfusionpressureandbraintissueoxygenationinacutebraininjuryasystematicreviewanddoseresponsemetaanalysis",
+    "telehealthtosupportcoordinatedspontaneousawakeningandbreathingtrialsininvasiveventilationtheteachclusterrandomizedclinicaltrial",
+    "prehospitalantibioticsforpatientswithsuspectedsepsisthepitstopantibioticsfactorialrandomizedclinicaltrial",
+    "prehospitalfluidresuscitationforpatientswithsuspectedsepsisthepitstopfluidsfactorialrandomizedclinicaltrial",
+    "ringerslactateversussalineinthefluidsinsepticshockfisshtrialamulticentreblindedparallelgrouprandomisedcontrolledtrial"
   ],
   "bulletins": [
     {
@@ -270,10 +276,19 @@
       "fichier": "bulletin-2026-11-21.pdf",
       "nb": 1,
       "crit": 0
+    },
+    {
+      "date": "2026-11-28",
+      "fichier": "bulletin-2026-11-28.pdf",
+      "nb": 4,
+      "crit": 0
     }
   ],
   "dernier_lot": [
-    "highflownasalcannulaversusconventionaloxygentherapyinadultswithdenovoacutehypoxemicrespiratoryfailureasystematicreviewandmetaanalysiswithtrialsequentialanalysis"
+    "telehealthtosupportcoordinatedspontaneousawakeningandbreathingtrialsininvasiveventilationtheteachclusterrandomizedclinicaltrial",
+    "prehospitalantibioticsforpatientswithsuspectedsepsisthepitstopantibioticsfactorialrandomizedclinicaltrial",
+    "prehospitalfluidresuscitationforpatientswithsuspectedsepsisthepitstopfluidsfactorialrandomizedclinicaltrial",
+    "ringerslactateversussalineinthefluidsinsepticshockfisshtrialamulticentreblindedparallelgrouprandomisedcontrolledtrial"
   ],
-  "derniere_execution": "2026-11-21"
+  "derniere_execution": "2026-11-28"
 }
