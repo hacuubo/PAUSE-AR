@@ -20,6 +20,12 @@
   </url>
   <!--FICHES:DEBUT-->
   <url>
+    <loc>https://pausear.fr/fiche/real-time-continuous-glucose-monitoring-added-to-arterial-blood/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/effect-of-discontinuing-antihypertensives-on-perioperative-hypot/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -202,6 +208,12 @@
   <url>
     <loc>https://pausear.fr/fiche/elective-peri-operative-management-of-adults-taking-glucagon-lik/</loc>
     <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/perioperative-ketamine-for-prevention-of-chronic-post-surgical-p/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
