@@ -1,14 +1,12 @@
 {
- "date": "2026-11-28",
- "sujet": "Les sorties de la semaine du lundi 23 novembre",
+ "date": "2026-12-05",
+ "sujet": "Les sorties de la semaine du lundi 30 novembre",
  "rappel": false,
  "congres": "",
- "lundi": "2026-11-23",
- "nb": 4,
+ "lundi": "2026-11-30",
+ "nb": 2,
  "ancres": [
-  "telehealth-to-support-coordinated-spontaneous-awakening-and-brea",
-  "prehospital-antibiotics-for-patients-with-suspected-sepsis-the-p",
-  "prehospital-fluid-resuscitation-for-patients-with-suspected-seps",
-  "ringer-s-lactate-versus-saline-in-the-fluids-in-septic-shock-fis"
+  "real-time-continuous-glucose-monitoring-added-to-arterial-blood",
+  "perioperative-ketamine-for-prevention-of-chronic-post-surgical-p"
  ]
 }

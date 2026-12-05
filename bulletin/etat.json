@@ -214,7 +214,9 @@
     "telehealthtosupportcoordinatedspontaneousawakeningandbreathingtrialsininvasiveventilationtheteachclusterrandomizedclinicaltrial",
     "prehospitalantibioticsforpatientswithsuspectedsepsisthepitstopantibioticsfactorialrandomizedclinicaltrial",
     "prehospitalfluidresuscitationforpatientswithsuspectedsepsisthepitstopfluidsfactorialrandomizedclinicaltrial",
-    "ringerslactateversussalineinthefluidsinsepticshockfisshtrialamulticentreblindedparallelgrouprandomisedcontrolledtrial"
+    "ringerslactateversussalineinthefluidsinsepticshockfisshtrialamulticentreblindedparallelgrouprandomisedcontrolledtrial",
+    "realtimecontinuousglucosemonitoringaddedtoarterialbloodgasguidedglycaemicmanagementduringpancreatoduodenectomyarandomisedcontrolledtrial",
+    "perioperativeketamineforpreventionofchronicpostsurgicalpainamulticentrerandomisedcontrolledclinicaltrial"
   ],
   "bulletins": [
     {
@@ -282,13 +284,17 @@
       "fichier": "bulletin-2026-11-28.pdf",
       "nb": 4,
       "crit": 0
+    },
+    {
+      "date": "2026-12-05",
+      "fichier": "bulletin-2026-12-05.pdf",
+      "nb": 2,
+      "crit": 1
     }
   ],
   "dernier_lot": [
-    "telehealthtosupportcoordinatedspontaneousawakeningandbreathingtrialsininvasiveventilationtheteachclusterrandomizedclinicaltrial",
-    "prehospitalantibioticsforpatientswithsuspectedsepsisthepitstopantibioticsfactorialrandomizedclinicaltrial",
-    "prehospitalfluidresuscitationforpatientswithsuspectedsepsisthepitstopfluidsfactorialrandomizedclinicaltrial",
-    "ringerslactateversussalineinthefluidsinsepticshockfisshtrialamulticentreblindedparallelgrouprandomisedcontrolledtrial"
+    "realtimecontinuousglucosemonitoringaddedtoarterialbloodgasguidedglycaemicmanagementduringpancreatoduodenectomyarandomisedcontrolledtrial",
+    "perioperativeketamineforpreventionofchronicpostsurgicalpainamulticentrerandomisedcontrolledclinicaltrial"
   ],
-  "derniere_execution": "2026-11-28"
+  "derniere_execution": "2026-12-05"
 }
