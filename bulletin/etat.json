@@ -224,7 +224,8 @@
     "2027americansocietyofanesthesiologistspracticeadvisoryonperioperativepainmanagementusinglocalandregionalanalgesiafororthopedicsurgeries",
     "positiveendexpiratorypressuretitrationwithelectricalimpedancetomographyversuslowpeepfio2tableforpatientswithacuterespiratorydistresssyndromethepetmulticenterrandomizedtrial",
     "hemodynamiceffectsofketaminevsetomidateduringtrachealintubationofcriticallyilladults",
-    "heterogeneityoftreatmenteffectofhighpeeponsurvivalinacuterespiratorydistresssyndrome"
+    "heterogeneityoftreatmenteffectofhighpeeponsurvivalinacuterespiratorydistresssyndrome",
+    "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis"
   ],
   "bulletins": [
     {
@@ -304,16 +305,16 @@
       "fichier": "bulletin-2026-12-12.pdf",
       "nb": 7,
       "crit": 0
+    },
+    {
+      "date": "2026-12-19",
+      "fichier": "bulletin-2026-12-19.pdf",
+      "nb": 1,
+      "crit": 1
     }
   ],
   "dernier_lot": [
-    "2027americansocietyofanesthesiologistspracticeadvisoryforpreoperativeassessmentandoptimization",
-    "brachialplexusblocktechniquesforupperlimbsurgerydistaltotheshoulderabayesiannetworkmetaanalysisofrandomisedcontrolledtrials",
-    "perioperativepainmanagementforoesophagectomyasystematicreviewandprocedurespecificpostoperativepainmanagementprospectrecommendations",
-    "2027americansocietyofanesthesiologistspracticeadvisoryonperioperativepainmanagementusinglocalandregionalanalgesiafororthopedicsurgeries",
-    "positiveendexpiratorypressuretitrationwithelectricalimpedancetomographyversuslowpeepfio2tableforpatientswithacuterespiratorydistresssyndromethepetmulticenterrandomizedtrial",
-    "hemodynamiceffectsofketaminevsetomidateduringtrachealintubationofcriticallyilladults",
-    "heterogeneityoftreatmenteffectofhighpeeponsurvivalinacuterespiratorydistresssyndrome"
+    "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis"
   ],
-  "derniere_execution": "2026-12-12"
+  "derniere_execution": "2026-12-19"
 }

@@ -1,17 +1,11 @@
 {
- "date": "2026-12-12",
- "sujet": "Les sorties de la semaine du lundi 7 décembre",
+ "date": "2026-12-19",
+ "sujet": "Les sorties de la semaine du lundi 14 décembre",
  "rappel": false,
  "congres": "",
- "lundi": "2026-12-07",
- "nb": 7,
+ "lundi": "2026-12-14",
+ "nb": 1,
  "ancres": [
-  "2027-american-society-of-anesthesiologists-practice-advisory-for",
-  "brachial-plexus-block-techniques-for-upper-limb-surgery-distal-t",
-  "peri-operative-pain-management-for-oesophagectomy-a-systematic-r",
-  "2027-american-society-of-anesthesiologists-practice-advisory-on",
-  "positive-end-expiratory-pressure-titration-with-electrical-imped",
-  "hemodynamic-effects-of-ketamine-vs-etomidate-during-tracheal-int",
-  "heterogeneity-of-treatment-effect-of-high-peep-on-survival-in-ac"
+  "neuraxial-vs-general-anaesthesia-for-patients-undergoing-hip-fra"
  ]
 }
