@@ -225,7 +225,8 @@
     "positiveendexpiratorypressuretitrationwithelectricalimpedancetomographyversuslowpeepfio2tableforpatientswithacuterespiratorydistresssyndromethepetmulticenterrandomizedtrial",
     "hemodynamiceffectsofketaminevsetomidateduringtrachealintubationofcriticallyilladults",
     "heterogeneityoftreatmenteffectofhighpeeponsurvivalinacuterespiratorydistresssyndrome",
-    "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis"
+    "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis",
+    "managementofseriouslifethreateningbleedingandurgentsurgeryinpatientstakingoralanticoagulanttherapyanamericancollegeofchestphysiciansclinicalpracticeguideline"
   ],
   "bulletins": [
     {
@@ -311,10 +312,16 @@
       "fichier": "bulletin-2026-12-19.pdf",
       "nb": 1,
       "crit": 1
+    },
+    {
+      "date": "2026-12-26",
+      "fichier": "bulletin-2026-12-26.pdf",
+      "nb": 1,
+      "crit": 0
     }
   ],
   "dernier_lot": [
-    "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis"
+    "managementofseriouslifethreateningbleedingandurgentsurgeryinpatientstakingoralanticoagulanttherapyanamericancollegeofchestphysiciansclinicalpracticeguideline"
   ],
-  "derniere_execution": "2026-12-19"
+  "derniere_execution": "2026-12-26"
 }
