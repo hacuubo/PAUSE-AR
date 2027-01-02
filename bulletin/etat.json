@@ -226,7 +226,11 @@
     "hemodynamiceffectsofketaminevsetomidateduringtrachealintubationofcriticallyilladults",
     "heterogeneityoftreatmenteffectofhighpeeponsurvivalinacuterespiratorydistresssyndrome",
     "neuraxialvsgeneralanaesthesiaforpatientsundergoinghipfracturesurgeryrecommendationsfromtheinternationalconsensusonanaesthesiarelatedoutcomesaftersurgeryicarosgroupbasedonasystematicreviewandmetaanalysis",
-    "managementofseriouslifethreateningbleedingandurgentsurgeryinpatientstakingoralanticoagulanttherapyanamericancollegeofchestphysiciansclinicalpracticeguideline"
+    "managementofseriouslifethreateningbleedingandurgentsurgeryinpatientstakingoralanticoagulanttherapyanamericancollegeofchestphysiciansclinicalpracticeguideline",
+    "prospectguidelinefortotalhiparthroplastyupdatedsystematicreviewandprocedurespecificpostoperativepainmanagementrecommendations",
+    "expertconsensusstatementontheperioperativemanagementofadultpatientsundergoinghighriskthyroidectomyfromthesocietyforheadandneckanesthesia",
+    "pneumoperitoneumpressureguidedversuselectricalimpedancetomographytitratedpositiveendexpiratorypressureinolderadultsundergoinglaparoscopicsurgeryamulticentrerandomisednoninferioritytrial",
+    "earlylifeanaesthesiaexposureandbrainstructuralabnormalitiesinlateadolescenceandearlyadulthoodassessedbybrainmriafollowupofthemayoanesthesiasafetyinkidsstudy"
   ],
   "bulletins": [
     {
@@ -318,10 +322,18 @@
       "fichier": "bulletin-2026-12-26.pdf",
       "nb": 1,
       "crit": 0
+    },
+    {
+      "date": "2027-01-02",
+      "fichier": "bulletin-2027-01-02.pdf",
+      "nb": 3,
+      "crit": 0
     }
   ],
   "dernier_lot": [
-    "managementofseriouslifethreateningbleedingandurgentsurgeryinpatientstakingoralanticoagulanttherapyanamericancollegeofchestphysiciansclinicalpracticeguideline"
+    "expertconsensusstatementontheperioperativemanagementofadultpatientsundergoinghighriskthyroidectomyfromthesocietyforheadandneckanesthesia",
+    "pneumoperitoneumpressureguidedversuselectricalimpedancetomographytitratedpositiveendexpiratorypressureinolderadultsundergoinglaparoscopicsurgeryamulticentrerandomisednoninferioritytrial",
+    "earlylifeanaesthesiaexposureandbrainstructuralabnormalitiesinlateadolescenceandearlyadulthoodassessedbybrainmriafollowupofthemayoanesthesiasafetyinkidsstudy"
   ],
-  "derniere_execution": "2026-12-26"
+  "derniere_execution": "2027-01-02"
 }
