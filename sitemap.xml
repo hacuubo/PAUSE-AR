@@ -20,6 +20,12 @@
   </url>
   <!--FICHES:DEBUT-->
   <url>
+    <loc>https://pausear.fr/fiche/expert-consensus-statement-on-the-perioperative-management-of-ad/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/2027-american-society-of-anesthesiologists-practice-advisory-for/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -284,6 +290,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://pausear.fr/fiche/prospect-guideline-for-total-hip-arthroplasty-updated-systematic/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://pausear.fr/fiche/regional-anaesthesia-and-chronic-postsurgical-pain-a-systematic/</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -376,6 +388,12 @@
   <url>
     <loc>https://pausear.fr/fiche/commonly-used-interventional-procedures-for-non-cancer-chronic-s/</loc>
     <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/pneumoperitoneum-pressure-guided-versus-electrical-impedance-tom/</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1030,6 +1048,12 @@
   <url>
     <loc>https://pausear.fr/fiche/epidural-analgesia-versus-dural-puncture-epidural-analgesia-in-l/</loc>
     <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://pausear.fr/fiche/early-life-anaesthesia-exposure-and-brain-structural-abnormaliti/</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

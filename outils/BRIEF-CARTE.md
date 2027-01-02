@@ -97,6 +97,8 @@ consulté), et tout ce que tu n'as pas pu vérifier (et as donc omis).
 
 ## Année et date
 
-`data-year` doit être **2025 ou 2026** (les seules années affichées). Quand la date de mise en ligne
-(ArticleDate) est en 2024 alors que l'article paraît dans un numéro 2025, utiliser la **date PubMed**
-(numéro) dans `.meta` et `data-year="2025"`. Ne jamais mettre 2024.
+`data-year` doit être **l'année en cours ou l'année précédente** : ce sont les deux seules années que
+la page affiche, les cartes plus anciennes étant retirées au chargement. Au 2 janvier 2027, cela veut
+dire **2026 ou 2027**. Quand la date de mise en ligne (ArticleDate) précède de plus d'un an le numéro
+dans lequel l'article paraît, utiliser la **date du numéro** dans `.meta` et l'année correspondante
+dans `data-year`. Ne jamais écrire une année antérieure à l'année précédente.
